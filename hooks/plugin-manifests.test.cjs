@@ -25,6 +25,7 @@ test('release workflow is reusable and pins the reviewed plugin source', () => {
   const workflow = fs.readFileSync(path.join(root, '.github/workflows/update-binaries.yml'), 'utf8');
   assert.match(workflow, /workflow_call:/);
   assert.match(workflow, /plugin_source_sha:/);
+  assert.match(workflow, /repository: anortham\/julie-plugin/);
   assert.match(workflow, /ref: \$\{\{ inputs\.plugin_source_sha \}\}/);
   assert.match(workflow, /token: \$\{\{ secrets\.publication_token \|\| github\.token \}\}/);
   assert.match(workflow, /GH_TOKEN: \$\{\{ secrets\.publication_token \|\| github\.token \}\}/);

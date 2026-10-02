@@ -42,6 +42,7 @@ jobs:
       - name: Checkout plugin repo
         uses: actions/checkout@v4
         with:
+          repository: anortham/julie-plugin
           ref: ${{ inputs.plugin_source_sha }}
           token: ${{ secrets.publication_token || github.token }}
 

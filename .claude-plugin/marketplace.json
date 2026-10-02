@@ -11,7 +11,7 @@
       "name": "julie",
       "source": "./",
       "description": "Code intelligence server with tree-sitter parsing and Tantivy full-text search for instant, accurate results",
-      "version": "8.0.0",
+      "version": "8.0.1",
       "category": "developer-tools"
     }
   ]

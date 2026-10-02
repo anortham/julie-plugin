@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "julie",
-  "version": "8.0.0",
+  "version": "8.0.1",
   "description": "Code intelligence server: search, navigation, and refactoring across 36 languages",
   "author": {
     "name": "Alan Northam"
